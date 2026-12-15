@@ -1,5 +1,5 @@
 title: Anthony Pernia
 url: https://anthonypernia.com
 permalink: pretty
-description: "Anthony Pernia, data platform engineer in Buenos Aires. I make sure the numbers almost every team acts on are right and on time."
+description: "Anthony Pernia, data platform engineer in Buenos Aires. Hundreds of terabytes, many people depending on them. I make sure the data arrives right and on time."
 exclude: [writing, AGENTS.md, CLAUDE.md, articulos_test, README.md, COPY.md, "1_Articulo*.md", "*.pdf"]
